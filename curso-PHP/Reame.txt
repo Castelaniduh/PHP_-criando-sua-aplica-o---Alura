@@ -1,0 +1,61 @@
+A extensão .php é importante para o Visual Studio Code entender que se trata de um arquivo em PHP.
+-----------------------------------------------------------------------------------------------------------
+PHP é uma linguagem de programação assim como qualquer outra que conhecemos, como Python, Java, Ruby, C++, C Sharp. É uma linguagem de programação completamente capaz de realizar tais tarefas gerais.
+-----------------------------------------------------------------------------------------------------------
+e queremos escrever código PHP e não somente texto, começamos o nosso arquivo com <?php. Quebramos linha para organizar o código. Podemos adicionar quantas quebras de linha quisermos. E depois vamos executar código PHP.
+-----------------------------------------------------------------------------------------------------------
+Aprendemos a exibir textos na tela através da função echo.
+-----------------------------------------------------------------------------------------------------------
+Importante: No PHP, assim como a maioria das linguagens, é interessante não utilizar caracteres especiais, como acentos e cedilha. Isso é uma convenção. Não quer dizer que o código não vai funcionar, mas há pessoas que trabalham com teclados de outros idiomas, que não possuem essas teclas em seus teclados e que podem executar nosso programa. Podemos facilitar a vida delas com essa estratégia.
+-----------------------------------------------------------------------------------------------------------
+Operadores aritméticos:
+
+Os operadores aritméticos (ou operadores matemáticos) são usados para realizar operações matemáticas básicas. Alguns dos operadores matemáticos no PHP são:
+
++ (adição)
+- (subtração)
+* (multiplicação)
+/ (divisão)
+% (resto da divisão)
+** (potência)
+-----------------------------------------------------------------------------------------------------------
+Operadores de comparação:
+
+Os operadores de comparação, como seu nome diz, são usados para comparar valores. Eles retornam um valor booleano (verdadeiro ou falso). Trabalharemos melhor com eles quando estivermos na aula de condicionais, em que vamos modificar o fluxo da aplicação dada alguma condição. Alguns operadores de comparação no PHP são: 
+
+== (igual a)
+=== (idêntico a)
+!= (diferente de)
+<> (diferente de)
+!== (não idêntico a)
+> (maior que)
+>= (maior ou igual a)
+< (menor que)
+<= (menor ou igual a)
+-----------------------------------------------------------------------------------------------------------
+Operadores lógicos:
+
+Esses operadores são usados quando queremos verificar duas ou mais condições e/ou expressões na aplicação. Eles fazem a comparação de valores booleanos e retornam também um resultado booleano.
+
+Os principais (mas não são os únicos) e mais comuns operadores lógicos no PHP são: AND (&&), OR (||) e NOT (!).
+-----------------------------------------------------------------------------------------------------------
+Operadores de incremento e decremento:
+
+Além dos operadores citados anteriormente, o operador de incremento é usado para aumentar o valor de uma variável em 1. Existem dois tipos de operadores de incremento: o operador de pré-incremento (++$variavel) e o operador de pós-incremento ($variavel++).
+
+O operador de pré-incremento (++$variavel) aumenta o valor da variável em 1 antes de usar a variável em uma expressão.
+-----------------------------------------------------------------------------------------------------------
+Além das estruturas de controle de fluxo que vimos até aqui (if/elseif/else, switch case e match), o PHP também possui um operador que nos permite tomar decisões que resultam em uma expressão: o operador ternário ?:.
+
+Esse operador serve para avaliar determinada expressão, caso seja verdadeira, retornar uma segunda expressão e, caso seja falso, retornar uma terceira expressão. O uso de 3 possíveis expressões é o que dá nome a esse operador. 
+Sua sintaxe é a seguinte:
+
+$resultado = $expressao1 ? $expressao2 : $expressao3;
+
+
+Se $expressao1 for verdadeira (true), $resultado terá o valor de $expressão2. Caso contrário, $resultado terá o valor de $expressão3.
+
+Esse operador não é tão simples de se entender no início, então, não se preocupe se não tiver ficado claro por enquanto. Conforme nós vamos avançando nos estudos, esse tipo de operador mais “complexo” vai fazer mais sentido.
+-----------------------------------------------------------------------------------------------------------
+var_dump($argv); par alistar itens de uma array
+-----------------------------------------------------------------------------------------------------------
